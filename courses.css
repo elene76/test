@@ -1,0 +1,554 @@
+@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Be Vietnam Pro', sans-serif;
+    background-color: #eaeaec;
+}
+
+.cont {
+    max-width: 1400px;
+    margin: 0 auto;
+    margin-top: 20px;
+}
+
+.container {
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+.top {
+    background-color: #FF9500;
+    height: 55px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    padding: 0 14px;
+    gap: 23px;
+    font-size: 14px;
+}
+
+.top p {
+    color: white;
+}
+
+.top i {
+    color: white;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    height: 81px;
+}
+
+.left-side {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.right-side {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    font-size: 14px;
+}
+
+.fa-bars {
+    display: none;
+}
+
+.logo {
+    height: 44px;
+}
+
+nav ul {
+    display: flex;
+}
+
+ul li {
+    list-style: none;
+}
+
+ul li a {
+    display: block;
+    text-decoration: none;
+    color: black;
+    font-size: 14px;
+
+    width: 105px;
+    height: 45px;
+    border-radius: 6px;
+    padding: 12px 20px;
+
+    text-align: center;
+    line-height: 21px;
+}
+
+ul li a:hover {
+    background: #F1F1F3;
+    color: #262626;
+    cursor: pointer;
+}
+
+.sign-up {
+    font-size: 14px;
+    padding: 12px 24px;
+    border: none;
+    background-color: #eaeaec;
+    border-radius: 6px;
+}
+
+.sign-up:hover {
+    background-color: #FF9500;
+    cursor: pointer;
+    color: #262626;
+}
+
+.login {
+    background-color: #eaeaec;
+    border: none;
+    border-radius: 6px;
+    color: rgb(255, 255, 255);
+    width: 86px;
+    height: 45px;
+    font-size: 14px;
+    padding: 12px 24px;
+    color: #262626;
+}
+
+.login:hover {
+    background-color: #FF9500;
+    cursor: pointer;
+    color: #262626;
+}
+
+.head-on {
+    margin-top: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 50px;
+    border-bottom: 1px solid #E4E4E7;
+}
+
+.top-title {
+    font-size: 38px;
+    color: #262626;
+    width: 50%;
+}
+
+.top-text {
+    font-size: 18px;
+    color: #59595A;
+    width: 50%;
+    text-align: left;
+}
+
+.cards {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-top: 80px;
+    gap: 40px;
+}
+
+.course-disc {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: #FFFFFF;
+    gap: 40px;
+    border-radius: 10px;
+    padding: 40px;
+    width: 1280px;
+}
+
+.benefits-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.benefits h5 {
+    font-size: 20px;
+    text-align: left;
+    margin-bottom: 4px;
+    color: #262626;
+}
+
+.benefits-content p {
+    font-size: 16px;
+    text-align: left;
+    margin: 0;
+    max-width: 1031px;
+    color: #59595A;
+}
+
+.view-all {
+    background-color: #FCFCFD;
+    border: 1px solid #F1F1F3;
+    border-radius: 6px;
+    color: black;
+    width: 119px;
+    height: 49px;
+    font-size: 14px;
+    padding: 14px 16px;
+}
+
+.view-all:hover {
+    background-color: #FF9500;
+    cursor: pointer;
+    color: rgb(255, 255, 255);
+}
+
+.course-discription {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 24px;
+}
+
+.info {
+    display: flex;
+    justify-content: space-between;
+}
+
+.left {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    font-size: 14px;
+}
+
+.right {
+    display: flex;
+    align-items: center;
+    font-size: 16px;
+}
+
+.data {
+    background-color: #FFFFFF;
+    border-radius: 6px;
+    border: 1px solid #F1F1F3;
+    padding: 8px 14px;
+}
+
+.images {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.curriculum {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border: 1px solid #F1F1F3;
+    border-radius: 10px;
+    width: 100%px;
+}
+
+.curriculum h4 {
+    margin: 0;
+    padding: 20px 24px;
+    border-bottom: 1px solid #F1F1F3;
+}
+
+.plan {
+    display: flex;
+    justify-content: center;
+    padding: 24px 40px;
+    gap: 40px;
+}
+
+.day {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    border-left: 1px solid #F1F1F3;
+    padding-left: 15px;
+}
+
+.day1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.plan p {
+    font-size: 16px;
+    color: #333333;
+}
+
+.plan h1 {
+    font-size: 40px;
+    color: #262626;
+}
+
+.container4 {
+    margin: 0;
+    padding: 0;
+    background-color: white;
+    margin-top: 100px;
+}
+
+.pers-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: left;
+    gap: 30px;
+    width: 304px;
+}
+
+.infor {
+    padding-bottom: 40px;
+    border-bottom: 1px solid #F1F1F3;
+    display: flex;
+    justify-content: space-between;
+    padding-top: 60px;
+    padding-bottom: 20px;
+}
+
+.home {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 229px;
+    gap: 10px;
+}
+
+.other {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.other a {
+    text-decoration: none;
+    color: black;
+    align-items: right;
+    text-align: left;
+    font-size: 18px;
+}
+
+.other p {
+    font-size: 16px;
+    color: #59595A;
+}
+
+.logo1 {
+    width: 44px;
+}
+
+.inline {
+    display: flex;
+    justify-content: flex-start;
+}
+
+.gap1 {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.links {
+    display: flex;
+    flex-direction: row;
+    gap: 14px;
+}
+
+.icon {
+    width: 44;
+    height: 44;
+    border-radius: 6px;
+    padding: 12px;
+    border: 1px solid #F1F1F3;
+    background-color: #F7F7F8;
+}
+
+.home h5 {
+    font-size: 18px;
+    color: #4C4C4D;
+}
+
+.rights {
+    text-align: center;
+    padding-top: 40px;
+    color: #656567;
+    font-size: 14px;
+    padding-bottom: 20px;
+}
+
+
+
+@media only screen and (max-width: 768px) {
+
+    .container {
+        padding: 0 10px;
+    }
+
+    .top {
+        height: auto;
+        padding: 10px 14px;
+        flex-wrap: wrap;
+    }
+
+    .navbar {
+        height: auto;
+        padding: 20px 0;
+    }
+
+    .left-side {
+        gap: 15px;
+    }
+
+    nav {
+        display: none;
+    }
+
+    .right-side {
+        gap: 15px;
+    }
+
+    .fa-bars {
+        display: block;
+    }
+
+    .head-on {
+        flex-direction: column;
+        align-items: flex-start;
+        padding-bottom: 30px;
+        margin-top: 50px;
+        gap: 20px;
+    }
+
+    .top-title,
+    .top-text {
+        width: 100%;
+        flex: 1 1 auto;
+    }
+
+    .cards {
+        margin-top: 40px;
+        gap: 20px;
+    }
+
+    .course-disc {
+        padding: 20px;
+        gap: 20px;
+        width: 100%;
+    }
+
+    .benefits-content {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .benefits h5 {
+        font-size: 24px;
+    }
+
+    .benefits-content p {
+        max-width: 100%;
+    }
+
+    .view-all {
+        width: 119px;
+        height: 49px;
+    }
+
+    .images {
+        display: flex;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .images img {
+        width: 100%;
+        height: auto;
+    }
+
+    .info {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .left {
+        gap: 10px;
+    }
+
+    .curriculum h4 {
+        padding: 15px 20px;
+    }
+
+    .plan {
+        flex-direction: column;
+        padding: 15px 20px;
+        gap: 10px;
+    }
+
+    .day {
+        border-left: none;
+        border-top: 1px solid #F1F1F3;
+        padding-top: 15px;
+        padding-left: 0;
+    }
+
+    .day1 {
+        padding-top: 0;
+        padding-left: 0;
+    }
+
+    .plan h1 {
+        font-size: 30px;
+        flex: 0 0 40px;
+    }
+
+    .infor {
+        flex-direction: column;
+        gap: 40px;
+        padding-top: 40px;
+    }
+
+    .pers-info {
+        width: 100%;
+        gap: 20px;
+    }
+
+    .other {
+        flex-direction: column;
+        gap: 30px;
+        width: 100%;
+    }
+
+    .home {
+        width: 100%;
+        gap: 10px;
+        align-items: flex-start;
+        text-align: left;
+    }
+
+    .other .home div a {
+        font-size: 16px;
+    }
+
+    .links {
+        justify-content: flex-start;
+    }
+
+    .rights {
+        padding-top: 20px;
+    }
+}

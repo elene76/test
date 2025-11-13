@@ -1,0 +1,403 @@
+@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Be Vietnam Pro', sans-serif;
+    background-color: #eaeaec;
+}
+
+.cont {
+    max-width: 1400px;
+    margin: 0 auto;
+    margin-top: 20px;
+}
+
+.container {
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+.top {
+    background-color: #FF9500;
+    height: 55px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    padding: 0 14px;
+    gap: 23px;
+    font-size: 14px;
+}
+
+.top p {
+    color: white;
+}
+
+.top i {
+    color: white;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    height: 81px;
+}
+
+.left-side {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.right-side {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    font-size: 14px;
+}
+
+.fa-bars {
+    display: none;
+}
+
+.logo {
+    height: 44px;
+}
+
+nav ul {
+    display: flex;
+}
+
+ul li {
+    list-style: none;
+}
+
+ul li a {
+    display: block;
+    text-decoration: none;
+    color: black;
+    font-size: 14px;
+
+    width: 105px;
+    height: 45px;
+    border-radius: 6px;
+    padding: 12px 20px;
+
+    text-align: center;
+    line-height: 21px;
+}
+
+ul li a:hover {
+    background: #F1F1F3;
+    color: #262626;
+    cursor: pointer;
+}
+
+.sign-up {
+    font-size: 14px;
+    padding: 12px 24px;
+    border: none;
+    background-color: #eaeaec;
+    border-radius: 6px;
+}
+
+.sign-up:hover {
+    background-color: #FF9500;
+    cursor: pointer;
+    color: rgb(255, 255, 255);
+}
+
+.login {
+    background-color: #eaeaec;
+    border: none;
+    border-radius: 6px;
+    width: 86px;
+    height: 45px;
+    font-size: 14px;
+    padding: 12px 24px;
+    color: #262626;
+}
+
+.login:hover {
+    background-color: #FF9500;
+    cursor: pointer;
+    color: rgb(255, 255, 255);
+}
+
+
+
+.contact-section {
+    display: flex;
+    justify-content: center;
+    padding: 60px 20px;
+}
+
+.contact-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fff;
+    border-radius: 10px;
+    padding: 40px;
+    max-width: 900px;
+    width: 100%;
+    gap: 40px;
+}
+
+.contact-text {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 15px;
+}
+
+.contact-text h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+    color: #2f2f2f;
+}
+
+.contact-text p {
+    color: #555;
+}
+
+.contact-form {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input {
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 12px 14px;
+    font-size: 15px;
+}
+
+.contact-form input:hover {
+    background-color: #FFEACC;
+    cursor: pointer;
+
+}
+
+.contact-form button {
+    background-color: #FF9500;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    padding: 12px 0;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background-color: #e78600;
+}
+
+
+.pers-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: left;
+    gap: 30px;
+    width: 304px;
+}
+
+.infor {
+    padding-bottom: 40px;
+    border-bottom: 1px solid #F1F1F3;
+    display: flex;
+    justify-content: space-between;
+    padding-top: 60px;
+    padding-bottom: 20px;
+}
+
+.home {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 229px;
+    gap: 10px;
+}
+
+.other {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.other a {
+    text-decoration: none;
+    color: black;
+    align-items: right;
+    text-align: left;
+    font-size: 18px;
+}
+
+.other p {
+    font-size: 16px;
+    color: #59595A;
+}
+
+.logo1 {
+    width: 44px;
+}
+
+.inline {
+    display: flex;
+    justify-content: flex-start;
+}
+
+.gap1 {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.links {
+    display: flex;
+    flex-direction: row;
+    gap: 14px;
+}
+
+.icon {
+    width: 44;
+    height: 44;
+    border-radius: 6px;
+    padding: 12px;
+    border: 1px solid #F1F1F3;
+    background-color: #F7F7F8;
+}
+
+.home h5 {
+    font-size: 18px;
+    color: #4C4C4D;
+}
+
+.rights {
+    text-align: center;
+    padding-top: 40px;
+    color: #656567;
+    font-size: 14px;
+    padding-bottom: 20px;
+}
+
+/* 📱 Responsive დიზაინი */
+@media (max-width: 768px) {
+    .container {
+        padding: 0 10px;
+    }
+
+    .top {
+        height: auto;
+        padding: 10px 14px;
+        flex-wrap: wrap;
+    }
+
+    .navbar {
+        height: auto;
+        padding: 20px 0;
+    }
+
+    .left-side {
+        gap: 15px;
+    }
+
+    nav {
+        display: none;
+    }
+
+    .right-side {
+        gap: 15px;
+    }
+
+    .fa-bars {
+        display: block;
+    }
+
+    .contact-container {
+        flex-direction: column;
+        gap: 25px;
+        padding: 30px 20px;
+    }
+
+    .contact-text h2 {
+        font-size: 24px;
+    }
+
+    .contact-text p {
+        font-size: 15px;
+    }
+
+    .contact-form button {
+        font-size: 14px;
+    }
+
+    .contact-form {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .contact-form label {
+        font-size: 14px;
+        margin-bottom: 5px;
+    }
+
+    .contact-form input,
+    .contact-form button {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+        font-size: 15px;
+    }
+
+    .infor {
+        flex-direction: column;
+        gap: 40px;
+        padding-top: 40px;
+    }
+
+    .pers-info {
+        width: 100%;
+        gap: 20px;
+    }
+
+    .other {
+        flex-direction: column;
+        gap: 30px;
+        width: 100%;
+    }
+
+    .home {
+        width: 100%;
+        gap: 10px;
+        align-items: flex-start;
+        text-align: left;
+    }
+
+    .other .home div a {
+        font-size: 16px;
+    }
+
+    .links {
+        justify-content: flex-start;
+    }
+
+    .rights {
+        padding-top: 20px;
+    }
+
+
+}
